@@ -1,0 +1,28 @@
+uber-lms-frontend/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── Footer.jsx
+│   │   ├── ServiceCard.jsx
+│   │   ├── ContactForm.jsx
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── About.jsx
+│   │   ├── Services.jsx
+│   │   ├── Contact.jsx
+│   │   ├── Dashboard.jsx
+│   ├── layouts/
+│   │   └── MainLayout.jsx
+│   ├── routes/
+│   │   └── AppRoutes.jsx
+│   ├── context/
+│   │   └── AppContext.jsx
+│   ├── data/
+│   │   └── services.js
+│   ├── App.jsx
+│   ├── index.js
+├── tailwind.config.js
+├── package.json
+└── README.md
